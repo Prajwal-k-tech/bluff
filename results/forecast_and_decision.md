@@ -18,6 +18,8 @@ Latency is p99-gated, with wall counts descriptive under the Stage 3v protocol.
 
 ## Challenge calibration
 
+![Reliability diagram for adjusted synthetic challenge forecasts](forecast_calibration.png)
+
 Adjusted forecast probabilities and observed challenge frequencies on the
 protocol's eligible synthetic records. The table reflects that selection
 and gives no population-wide challenge rate. Bins with no observations have
@@ -41,6 +43,9 @@ no mean. The primary effect separately weights identities.
 ```bash
 python -m experiments.replay_forecast_and_decision
 ```
+
+To regenerate the calibration figure, install `matplotlib==3.11.0` and
+run the same command with `--plot`.
 
 The [portable inputs](forecast_and_decision_inputs.json) include the
 identity-level effects, source SHA-256 values, original study seeds and
