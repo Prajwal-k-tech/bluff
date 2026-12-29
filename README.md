@@ -9,8 +9,10 @@ on the link between opponent forecasts and decisions.
 
 [Play the hosted demo](https://bluff-study.vercel.app/) · [Project status](STATUS.md)
 
-Benchmark in progress. See [STATUS.md](STATUS.md) for verified checks and
-the evidence required for a headline result.
+[Forecast vs. decision results](results/forecast_and_decision.md) compare two
+frozen synthetic studies: the learner improved challenge forecasts, and the
+policy that used them had a lower post-switch win rate. The report links
+its inputs and reproduction command.
 
 ## What is in this repository
 

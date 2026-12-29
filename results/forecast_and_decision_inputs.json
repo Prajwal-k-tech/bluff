@@ -1,0 +1,1172 @@
+{
+  "ruleset": "bluff-public-pile-v3",
+  "studies": {
+    "forecast": {
+      "source_sha256": "6c466ec3a5423ba8a4fa510349df905ffe2dcd46aa618ee47eee92b8ced77e8a",
+      "evidence": "synthetic_shadow_predictive_stage3x_gate",
+      "verdict": "pass",
+      "bootstrap_seed": 661002,
+      "bootstrap_draws": 10000,
+      "protocol": {
+        "analysis_seeds": {
+          "delta_brier_fc": {
+            "bootstrap": 661012
+          },
+          "delta_brier_fc_bootstrap": 661012,
+          "delta_nll_adj": {
+            "bootstrap": 661022
+          },
+          "delta_nll_adj_bootstrap": 661022,
+          "law_collapsed": {
+            "bootstrap": 761002,
+            "sign_flip": 761001
+          },
+          "per_family_bootstrap": {
+            "adaptive": 661102,
+            "competitive": 661103,
+            "math": 661101
+          },
+          "primary": {
+            "bootstrap": 661002,
+            "sign_flip": 661001
+          },
+          "sensitivity": {
+            "bootstrap": 761002,
+            "sign_flip": 761001
+          }
+        },
+        "confirmatory_seed_base": 202832000000,
+        "decision_cap": 512,
+        "game_seconds": 60.0,
+        "plan_sha256": "8170adc26ea62e41a14bb038cf40d6aceb5ea760a0695843aeaa5c64baf33d79",
+        "schedules": {
+          "stable": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "switched": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      },
+      "identities": [
+        {
+          "index": 0,
+          "family": "math",
+          "included": true,
+          "effect": -0.16921159870003466
+        },
+        {
+          "index": 1,
+          "family": "math",
+          "included": true,
+          "effect": -0.13995483774954925
+        },
+        {
+          "index": 2,
+          "family": "math",
+          "included": true,
+          "effect": -0.12956442400801904
+        },
+        {
+          "index": 3,
+          "family": "math",
+          "included": true,
+          "effect": -0.19928263805359211
+        },
+        {
+          "index": 4,
+          "family": "math",
+          "included": true,
+          "effect": -0.10856330893894522
+        },
+        {
+          "index": 5,
+          "family": "math",
+          "included": true,
+          "effect": -0.09812300160665315
+        },
+        {
+          "index": 6,
+          "family": "math",
+          "included": true,
+          "effect": -0.10738557966832223
+        },
+        {
+          "index": 7,
+          "family": "math",
+          "included": true,
+          "effect": -0.112021543425808
+        },
+        {
+          "index": 8,
+          "family": "math",
+          "included": true,
+          "effect": -0.09760439998726779
+        },
+        {
+          "index": 9,
+          "family": "math",
+          "included": true,
+          "effect": -0.16761395869498433
+        },
+        {
+          "index": 10,
+          "family": "math",
+          "included": true,
+          "effect": -0.10055607231763164
+        },
+        {
+          "index": 11,
+          "family": "math",
+          "included": true,
+          "effect": -0.1554505601744223
+        },
+        {
+          "index": 12,
+          "family": "math",
+          "included": true,
+          "effect": -0.1328364831674465
+        },
+        {
+          "index": 13,
+          "family": "math",
+          "included": true,
+          "effect": -0.12397117898308789
+        },
+        {
+          "index": 14,
+          "family": "math",
+          "included": true,
+          "effect": -0.17815937475297422
+        },
+        {
+          "index": 15,
+          "family": "math",
+          "included": true,
+          "effect": -0.09272038869714265
+        },
+        {
+          "index": 16,
+          "family": "math",
+          "included": true,
+          "effect": -0.18623913645064474
+        },
+        {
+          "index": 17,
+          "family": "math",
+          "included": true,
+          "effect": -0.20287478274882104
+        },
+        {
+          "index": 18,
+          "family": "math",
+          "included": true,
+          "effect": -0.14390732037023574
+        },
+        {
+          "index": 19,
+          "family": "math",
+          "included": true,
+          "effect": -0.09237859662131989
+        },
+        {
+          "index": 20,
+          "family": "math",
+          "included": true,
+          "effect": -0.16146443444935665
+        },
+        {
+          "index": 21,
+          "family": "math",
+          "included": true,
+          "effect": -0.17388193823617992
+        },
+        {
+          "index": 22,
+          "family": "math",
+          "included": true,
+          "effect": -0.20234225149262322
+        },
+        {
+          "index": 23,
+          "family": "math",
+          "included": true,
+          "effect": -0.1472034111757094
+        },
+        {
+          "index": 24,
+          "family": "math",
+          "included": true,
+          "effect": -0.18736180920354514
+        },
+        {
+          "index": 25,
+          "family": "math",
+          "included": true,
+          "effect": -0.16793347118491342
+        },
+        {
+          "index": 26,
+          "family": "math",
+          "included": true,
+          "effect": -0.1478625119814443
+        },
+        {
+          "index": 27,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.09868624131741477
+        },
+        {
+          "index": 28,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1860235272034237
+        },
+        {
+          "index": 29,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.20332260854647058
+        },
+        {
+          "index": 30,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.08426483831056271
+        },
+        {
+          "index": 31,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.10993477758023254
+        },
+        {
+          "index": 32,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.17647437539607255
+        },
+        {
+          "index": 33,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1648018773977389
+        },
+        {
+          "index": 34,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.2162033681431505
+        },
+        {
+          "index": 35,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1632256434020212
+        },
+        {
+          "index": 36,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.10924703962145249
+        },
+        {
+          "index": 37,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.13650182488422535
+        },
+        {
+          "index": 38,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.10848800863762902
+        },
+        {
+          "index": 39,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.08995096992902928
+        },
+        {
+          "index": 40,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.10218547955738011
+        },
+        {
+          "index": 41,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.16094726099356016
+        },
+        {
+          "index": 42,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.08382363729854121
+        },
+        {
+          "index": 43,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.16931059384046648
+        },
+        {
+          "index": 44,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.11350787648791857
+        },
+        {
+          "index": 45,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1840615235699904
+        },
+        {
+          "index": 46,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.07269921291112241
+        },
+        {
+          "index": 47,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1289196029568657
+        },
+        {
+          "index": 48,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.18724812143243444
+        },
+        {
+          "index": 49,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.17555415754562775
+        },
+        {
+          "index": 50,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.12455548898132171
+        },
+        {
+          "index": 51,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0903145293388887
+        },
+        {
+          "index": 52,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.17938479426630655
+        },
+        {
+          "index": 53,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.142319781012925
+        },
+        {
+          "index": 54,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.04142133210556682
+        },
+        {
+          "index": 55,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.012963657643626185
+        },
+        {
+          "index": 56,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.018686076290167063
+        },
+        {
+          "index": 57,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0393380286124869
+        },
+        {
+          "index": 58,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.02999955917730461
+        },
+        {
+          "index": 59,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.02271585051833525
+        },
+        {
+          "index": 60,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.04114046321030956
+        },
+        {
+          "index": 61,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.028177001485111788
+        },
+        {
+          "index": 62,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.027979928124971555
+        },
+        {
+          "index": 63,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.04920753144330781
+        },
+        {
+          "index": 64,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.039364908085656444
+        },
+        {
+          "index": 65,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0409256445597989
+        },
+        {
+          "index": 66,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.036325836985955685
+        },
+        {
+          "index": 67,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.025667939882250926
+        },
+        {
+          "index": 68,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.011824487360988086
+        },
+        {
+          "index": 69,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.022570547062427476
+        },
+        {
+          "index": 70,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.010244521284737216
+        },
+        {
+          "index": 71,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.01855189330786758
+        },
+        {
+          "index": 72,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.024123810945715397
+        },
+        {
+          "index": 73,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.018745356208545557
+        },
+        {
+          "index": 74,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.03298870168480711
+        },
+        {
+          "index": 75,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.04540607083325076
+        },
+        {
+          "index": 76,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.018343811939424193
+        },
+        {
+          "index": 77,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.034424153925668576
+        },
+        {
+          "index": 78,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.026952269366769966
+        },
+        {
+          "index": 79,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.04365964581054883
+        },
+        {
+          "index": 80,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.041003441006309184
+        }
+      ],
+      "calibration_bins": [
+        {
+          "lo": 0.0,
+          "hi": 0.1,
+          "mean_predicted": null,
+          "observed_frequency": null,
+          "n": 0
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "mean_predicted": null,
+          "observed_frequency": null,
+          "n": 0
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "mean_predicted": 0.2678725032342449,
+          "observed_frequency": 1.0,
+          "n": 23
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.4,
+          "mean_predicted": 0.35679568386012334,
+          "observed_frequency": 0.9583333333333334,
+          "n": 96
+        },
+        {
+          "lo": 0.4,
+          "hi": 0.5,
+          "mean_predicted": 0.4513123130689757,
+          "observed_frequency": 0.9056603773584906,
+          "n": 159
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.6,
+          "mean_predicted": 0.5716512965953798,
+          "observed_frequency": 0.9710467706013363,
+          "n": 898
+        },
+        {
+          "lo": 0.6,
+          "hi": 0.7,
+          "mean_predicted": 0.6426288981525945,
+          "observed_frequency": 0.9938763012859767,
+          "n": 3266
+        },
+        {
+          "lo": 0.7,
+          "hi": 0.8,
+          "mean_predicted": 0.747299921156996,
+          "observed_frequency": 0.9973897154789872,
+          "n": 3831
+        },
+        {
+          "lo": 0.8,
+          "hi": 0.9,
+          "mean_predicted": 0.8405338133925115,
+          "observed_frequency": 1.0,
+          "n": 1591
+        },
+        {
+          "lo": 0.9,
+          "hi": 1.0,
+          "mean_predicted": 0.9053162209857645,
+          "observed_frequency": 1.0,
+          "n": 5
+        }
+      ]
+    },
+    "decision": {
+      "source_sha256": "5e9f968f86de7ebe3089d76c9c189968d7f2697359d27d0fd9299b6a66cebd49",
+      "evidence": "synthetic_acting_flagship_joint_channel_stage3y_gate",
+      "verdict": "fail",
+      "bootstrap_seed": 631002,
+      "bootstrap_draws": 10000,
+      "protocol": {
+        "analysis_seeds": {
+          "primary": {
+            "bootstrap": 631002,
+            "sensitivity_bootstrap": 731002,
+            "sensitivity_sign_flip": 731001,
+            "sign_flip": 631001
+          },
+          "stable": {
+            "bootstrap": 635002,
+            "sensitivity_bootstrap": 735002,
+            "sensitivity_sign_flip": 735001,
+            "sign_flip": 635001
+          }
+        },
+        "confirmatory_seed_base": 202844000000,
+        "decision_cap": 512,
+        "game_seconds": 60.0,
+        "plan_sha256": "888ea858dd897de749db178a0db1b4a89b4952894a5b77edc33a2dd4589c5f33",
+        "schedules": {
+          "stable": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "switched": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      },
+      "identities": [
+        {
+          "index": 0,
+          "family": "math",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 1,
+          "family": "math",
+          "included": true,
+          "effect": 0.25
+        },
+        {
+          "index": 2,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 3,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 4,
+          "family": "math",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 5,
+          "family": "math",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 6,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 7,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 8,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 9,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 10,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 11,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 12,
+          "family": "math",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 13,
+          "family": "math",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 14,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 15,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 16,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 17,
+          "family": "math",
+          "included": true,
+          "effect": 0.0625
+        },
+        {
+          "index": 18,
+          "family": "math",
+          "included": true,
+          "effect": 0.0625
+        },
+        {
+          "index": 19,
+          "family": "math",
+          "included": true,
+          "effect": 0.0625
+        },
+        {
+          "index": 20,
+          "family": "math",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 21,
+          "family": "math",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 22,
+          "family": "math",
+          "included": true,
+          "effect": 0.0625
+        },
+        {
+          "index": 23,
+          "family": "math",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 24,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 25,
+          "family": "math",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 26,
+          "family": "math",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 27,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.1875
+        },
+        {
+          "index": 28,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 29,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 30,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 31,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.0625
+        },
+        {
+          "index": 32,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 33,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 34,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 35,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 36,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.3125
+        },
+        {
+          "index": 37,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 38,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.25
+        },
+        {
+          "index": 39,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 40,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 41,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 42,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 43,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 44,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 45,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 46,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 47,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 48,
+          "family": "adaptive",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 49,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 50,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 51,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 52,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 53,
+          "family": "adaptive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 54,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.25
+        },
+        {
+          "index": 55,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 56,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.4375
+        },
+        {
+          "index": 57,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 58,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 59,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 60,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 61,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 62,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.3125
+        },
+        {
+          "index": 63,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.1875
+        },
+        {
+          "index": 64,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.4375
+        },
+        {
+          "index": 65,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.25
+        },
+        {
+          "index": 66,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.3125
+        },
+        {
+          "index": 67,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.1875
+        },
+        {
+          "index": 68,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.25
+        },
+        {
+          "index": 69,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.3125
+        },
+        {
+          "index": 70,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 71,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 72,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 73,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 74,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.1875
+        },
+        {
+          "index": 75,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.125
+        },
+        {
+          "index": 76,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.125
+        },
+        {
+          "index": 77,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.0
+        },
+        {
+          "index": 78,
+          "family": "competitive",
+          "included": true,
+          "effect": 0.1875
+        },
+        {
+          "index": 79,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0625
+        },
+        {
+          "index": 80,
+          "family": "competitive",
+          "included": true,
+          "effect": -0.0625
+        }
+      ]
+    }
+  }
+}
