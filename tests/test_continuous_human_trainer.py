@@ -5,18 +5,18 @@ import json
 import pytest
 import torch
 
-from scripts.continuous_human_trainer import (
-    load_replay_buffer,
-    save_replay_buffer,
-    append_to_buffer,
-    run_continuous_update,
-    BUFFER_FILE,
-    MANIFEST_FILE,
-    OUTPUT_CHECKPOINT,
-)
+from nn.model import BluffNet
+from nn.training import save_checkpoint
+from scripts import continuous_human_trainer as trainer
 
 
 class TestContinuousHumanTrainer:
+    @pytest.fixture(autouse=True)
+    def isolate_training_state(self, monkeypatch, tmp_path):
+        monkeypatch.delenv("DATABASE_URL", raising=False)
+        monkeypatch.setattr(trainer, "BUFFER_FILE", str(tmp_path / "buffer.pt"))
+        monkeypatch.setattr(trainer, "MANIFEST_FILE", str(tmp_path / "manifest.json"))
+
     def test_buffer_save_and_load(self, tmp_path):
         test_states = torch.randn(10, 39)
         test_actions = torch.randint(0, 54, (10,))
@@ -37,16 +37,21 @@ class TestContinuousHumanTrainer:
         new_masks = torch.ones(15, 54, dtype=torch.bool)
 
         initial_count = 0
-        old_s, _, _ = load_replay_buffer()
+        old_s, _, _ = trainer.load_replay_buffer()
         if old_s is not None:
             initial_count = old_s.size(0)
 
-        total_after = append_to_buffer(new_states, new_actions, new_masks)
+        total_after = trainer.append_to_buffer(new_states, new_actions, new_masks)
         assert total_after == initial_count + 15
 
-    def test_end_to_end_continuous_adaptation(self):
+    def test_end_to_end_continuous_adaptation(self, tmp_path):
         """Verify full continuous update cycle executes and updates manifest."""
-        res = run_continuous_update(
+        base = str(tmp_path / "base.pt")
+        output = str(tmp_path / "adapted.pt")
+        save_checkpoint(BluffNet(), base)
+        res = trainer.run_continuous_update(
+            base_checkpoint=base,
+            output_checkpoint=output,
             epochs=1,
             batch_size=32,
             min_new_samples=64,
@@ -55,12 +60,12 @@ class TestContinuousHumanTrainer:
         assert "samples_ingested" in res
         assert res["samples_ingested"] >= 64
         assert "final_val_loss" in res
-        assert os.path.exists(OUTPUT_CHECKPOINT)
-        assert os.path.exists(MANIFEST_FILE)
+        assert os.path.exists(output)
+        assert os.path.exists(trainer.MANIFEST_FILE)
 
-        with open(MANIFEST_FILE, "r") as f:
+        with open(trainer.MANIFEST_FILE, "r") as f:
             manifest = json.load(f)
             assert len(manifest) >= 1
             latest = manifest[-1]
             assert "timestamp" in latest
-            assert latest["checkpoint_promoted"] == OUTPUT_CHECKPOINT
+            assert latest["checkpoint_promoted"] == output

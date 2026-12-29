@@ -16,6 +16,11 @@ MAIN_TEX_PATH = "docs/paper/main.tex"
 BIB_PATH = "docs/paper/references.bib"
 BENCHMARKS_PATH = "docs/benchmarks.md"
 
+pytestmark = pytest.mark.skipif(
+    not os.path.isdir("docs/paper"), reason="Unpublished manuscript is absent from public clones"
+)
+
+
 def load_file(path):
     assert os.path.exists(path), f"File missing: {path}"
     with open(path, "r", encoding="utf-8") as f:

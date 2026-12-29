@@ -1,6 +1,14 @@
 # Bluff
 
-Bluff is a two-player, imperfect-information card game with experimental agents and a small web interface. The repository combines a Python game engine, several rule-based and learned agent prototypes, tournament tooling, and a FastAPI/WebSocket backend with a Next.js frontend.
+**Can an AI tell when you’re bluffing, and does knowing help it win?**
+
+Bluff is a two-player imperfect-information card game and a research project
+on the link between opponent forecasts and decisions.
+
+[Play the hosted demo](https://bluff-study.vercel.app/) · [Project status](STATUS.md)
+
+Benchmark in progress. See [STATUS.md](STATUS.md) for verified checks and
+the evidence required for a headline result.
 
 ## What is in this repository
 
@@ -16,7 +24,15 @@ This is an active project and research prototype. The public branch contains imp
 
 ## Run a local game
 
-With Python and the dependencies in `requirements.txt` installed:
+Use Python 3.12. The pinned CPU environment was verified on Linux x86-64.
+
+```bash
+python3.12 -m venv .venv && source .venv/bin/activate
+python -m pip install -r requirements-ci.txt
+python -m pytest -q --ignore=tests/e2e
+```
+
+Start a local terminal game:
 
 ```bash
 python main.py
@@ -31,7 +47,7 @@ python main.py --bot bayesian
 Run a small bot tournament with:
 
 ```bash
-python test_bots.py --games 20
+python test_bots.py --games 20 --seed 20261005
 ```
 
 The tournament runner is an experiment script; this command is not a benchmark or evidence of agent strength. See [`docs/`](docs/) for the rules, agent descriptions, training notes, and deployment setup.

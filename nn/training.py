@@ -533,7 +533,7 @@ def ppo_update(net: "BluffNet | BluffNetXL", optimizer: torch.optim.Optimizer,
     return {k: v / max(1, updates) for k, v in metrics.items()}
 
 
-def rnad_update(net, optimizer, transitions, pool: OpponentPool,
+def rnad_update(net, optimizer, transitions, pool: "OpponentPool",
                 clip_eps=0.2, epochs=4, batch_size=256, gamma=0.99,
                 lam=0.95, ent_coef=0.02, vf_coef=0.5, kl_coef=0.01,
                 v_bar_ema: Optional[float] = None,

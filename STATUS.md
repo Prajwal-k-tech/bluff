@@ -1,0 +1,30 @@
+# Project status
+
+**Phase 0 · Public checkout verification · 2026-12-29**
+
+Bluff asks whether predicting deception helps an agent make better decisions in
+a two-player card game. The public checkout contains the original simulator,
+agent prototypes and web source. The hosted site is versioned separately.
+Results from different rulesets must be tracked separately.
+
+| Area | Status |
+| --- | --- |
+| Local environment | Python 3.12 CPU on Linux. Exact resolved packages in [requirements-ci.txt](requirements-ci.txt). |
+| Tournament smoke | `python test_bots.py --games 20 --seed 20261005` completed. The missing checkpoint produces a runtime warning and a fallback in neural matchups. This is a simulator smoke test. |
+| Playable demo | [Hosted frontend](https://bluff-study.vercel.app/) and `/api/bots` returned HTTP 200 on 2026-12-29. `/api/health` returned 404. A complete hosted game and cold-start time still need verification. |
+| Historical effect-size claim | The 4.9–5.8 percentage-point figure has no verified public command, results artifact or checkpoint. Exclude it from resume and project claims pending reproduction. |
+| Training | The legacy continuous trainer test uses synthetic fixtures. Its live database ingestion is unfinished. No downloadable trained checkpoint is part of this checkout. |
+| Research metrics | Benchmark in progress. Headline results require a public artifact, ruleset, configuration, seed manifest and reproducible analysis. |
+
+## What CI checks
+
+The Python job runs the public backend/simulator tests and the seeded tournament
+smoke. The optional paper checks skip when the unpublished manuscript directory
+is absent. The browser suite is run separately because it needs Next.js, system
+Chromium and two local servers.
+
+## Next gate
+
+Prespecify the detector ablation and match it to the relevant simulator,
+checkpoint and opponent profiles. Report the paired estimate and uncertainty
+alongside any censoring. Keep the forecast and decision endpoints separate.
