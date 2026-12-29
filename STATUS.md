@@ -18,6 +18,10 @@ Results from different rulesets must be tracked separately.
 
 ## What CI checks
 
+The [first GitHub Actions run](https://github.com/Prajwal-k-tech/bluff/actions/runs/52577670498)
+passed. A separate clean-venv run with local Chromium and Next.js completed
+with 98 passed and seven skipped.
+
 The Python job runs the public backend/simulator tests and the seeded tournament
 smoke. The optional paper checks skip when the unpublished manuscript directory
 is absent. The browser suite is run separately because it needs Next.js, system
