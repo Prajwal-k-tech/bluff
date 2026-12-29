@@ -23,3 +23,4 @@ jobs:
       - run: python -m pip install -r requirements-ci.txt
       - run: python -m pytest -q --ignore=tests/e2e
       - run: python test_bots.py --games 20 --seed 20261005
+      - run: python -m experiments.replay_historical_detector --check

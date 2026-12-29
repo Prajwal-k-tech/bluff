@@ -27,6 +27,14 @@ smoke. The optional paper checks skip when the unpublished manuscript directory
 is absent. The browser suite is run separately because it needs Next.js, system
 Chromium and two local servers.
 
+## Historical evidence
+
+The [historical detector report](results/historical_detector.md) includes the
+paired synthetic outcomes and a one-command scoring replay. It uses the
+Aces-first simulator. The replay recovered the archived estimates and did
+not corroborate the resume's quoted range. It does not rerun the experiment
+or estimate the current demo's strength.
+
 ## Next gate
 
 Prespecify the detector ablation and match it to the relevant simulator,
