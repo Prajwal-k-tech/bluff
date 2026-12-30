@@ -33,3 +33,4 @@ jobs:
       - run: python -m analysis.render_memory_forks | diff - results/m4_report.md
       - run: python -m analysis.score_shared_memory | diff - results/m5_scores.json
       - run: python -m analysis.render_shared_memory | diff - results/m5_report.md
+      - run: python -m analysis.render_finish_puzzle | diff - results/m10_puzzle.md

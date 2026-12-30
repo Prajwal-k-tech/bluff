@@ -1,0 +1,342 @@
+{
+  "eligible": 8,
+  "changed": 0,
+  "rows": [
+    {
+      "seed": 830000,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830000,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830001,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830001,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830002,
+      "seat": 0,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830002,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830003,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830003,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830004,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830004,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830005,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830005,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830006,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830006,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830007,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830007,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830008,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830008,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830009,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830009,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830010,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830010,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830011,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830011,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830012,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830012,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830013,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830013,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830014,
+      "seat": 0,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830014,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830015,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830015,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830016,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830016,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830017,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830017,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830018,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830018,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830019,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830019,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830020,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "truncated"
+    },
+    {
+      "seed": 830020,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830021,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830021,
+      "seat": 1,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830022,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830022,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830023,
+      "seat": 0,
+      "eligible": false,
+      "changed": false,
+      "termination": "win"
+    },
+    {
+      "seed": 830023,
+      "seat": 1,
+      "eligible": true,
+      "changed": false,
+      "termination": "win"
+    }
+  ]
+}
