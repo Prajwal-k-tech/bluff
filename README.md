@@ -26,6 +26,8 @@ Reproduce the table from published synthetic summaries with Python 3.12.
 python -m experiments.replay_forecast_and_decision --check
 ```
 
+**[Run the opponent model](results/latent_calls.md)** · Replay every prediction from synthetic observations with standard-library Python.
+
 ## A one-minute tour
 
 1. [Choose whether to challenge](results/decision_lab.md) with the same bluff probability at different stakes.

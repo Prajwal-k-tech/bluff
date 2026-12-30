@@ -38,3 +38,5 @@ jobs:
       - run: python -m analysis.report_opening_overlap | diff - results/opening_overlap.md
       - run: python -m analysis.report_mixed_memory | diff - results/mixed_memory.md
       - run: python -m analysis.check_headline
+      - run: python -m analysis.report_proof_response | diff - results/proof_response.md
+      - run: python -m analysis.replay_latent_calls | diff - results/latent_calls.md
