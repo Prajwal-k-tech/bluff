@@ -40,3 +40,15 @@ or estimate the current demo's strength.
 Prespecify the detector ablation and match it to the relevant simulator,
 checkpoint and opponent profiles. Report the paired estimate and uncertainty
 alongside any censoring. Keep the forecast and decision endpoints separate.
+
+## Synthetic memory probe • 2026-12-30
+
+Run `python -m analysis.bluff_stream_probe | diff - results/m1_stream_probe.json`
+with the CI Python version. Arrays contain the estimate and lower and upper
+percentile bootstrap limits. Each seed is one unit. The same seed draws
+drive all four estimators. Lower Brier is better. The mixture beat decay
+after the switch and lost on stable streams, failing the joint criterion.
+The switch coincides with a fresh reset, which favors that comparator.
+The timing metric counts observations until a forecast first exceeds half,
+with censoring at the horizon. These are artificial binary opportunities.
+No cards, strategic opponents, hidden labels or terminal wins are simulated.

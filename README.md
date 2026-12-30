@@ -14,6 +14,8 @@ frozen synthetic studies: the learner improved challenge forecasts, and the
 policy that used them had a lower post-switch win rate. The report links
 its inputs and reproduction command.
 
+**How fast should a bot forget?** [Try the change detector](analysis/bluff_stream_probe.py) · [Inspect the paired intervals](results/m1_stream_probe.json). The detector adapted faster after a sudden switch but lost accuracy on stable synthetic streams. It failed the advance criterion.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.
