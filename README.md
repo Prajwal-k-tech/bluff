@@ -5,9 +5,9 @@
 Bluff is a two-player imperfect-information card game and a research project
 on the link between opponent forecasts and decisions.
 
-[![Python CI](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml/badge.svg?branch=recruiter%2Fphase-0)](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml)
+[![Python CI](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml/badge.svg?branch=recruiter%2Fforecast-and-decision)](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml)
 
-[Play the hosted demo](https://bluff-study.vercel.app/) · [Project status](STATUS.md)
+[Play the hosted demo](https://bluff-study.vercel.app/) · [Would you call?](results/decision_lab.md) · [Project status](STATUS.md)
 
 [Forecast vs. decision results](results/forecast_and_decision.md) compare two
 frozen synthetic studies: the learner improved challenge forecasts, and the

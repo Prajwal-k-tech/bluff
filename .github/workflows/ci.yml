@@ -25,3 +25,4 @@ jobs:
       - run: python test_bots.py --games 20 --seed 20261005
       - run: python -m experiments.replay_historical_detector --check
       - run: python -m experiments.replay_forecast_and_decision --check
+      - run: python -m experiments.decision_lab --check
