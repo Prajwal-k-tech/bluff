@@ -1,0 +1,105 @@
+{
+  "ruleset": "bluff-public-pile-v3",
+  "rows": [
+    {
+      "family": "RoundHonestBot",
+      "seed": 841003,
+      "termination": "win",
+      "comparisons": 5,
+      "flips": 4,
+      "example": {
+        "turn": 1,
+        "pile": 3,
+        "pending": 3,
+        "reset": {
+          "action": "call_bluff",
+          "quantity": null,
+          "score": 2.4511774842044796,
+          "bluff": 0.9085295807007466,
+          "can_hold": 0.0431484115694642,
+          "challenge_score": 2.4511774842044796,
+          "play_risk": null,
+          "truthful": null,
+          "same_play": {
+            "quantity": 1,
+            "truthful": true,
+            "call_risk": 0.35,
+            "score": 2.4
+          }
+        },
+        "retained": {
+          "action": "play",
+          "quantity": 1,
+          "score": 2.43448275862069,
+          "bluff": 0.6848143738499838,
+          "can_hold": 0.0431484115694642,
+          "challenge_score": 1.1088862430999027,
+          "play_risk": 0.3586206896551724,
+          "truthful": true,
+          "same_play": {
+            "quantity": 1,
+            "truthful": true,
+            "call_risk": 0.3586206896551724,
+            "score": 2.43448275862069
+          }
+        }
+      }
+    },
+    {
+      "family": "RoundMathBot",
+      "incomplete_prefix": 0
+    },
+    {
+      "family": "RoundRandomBot",
+      "seed": 841023,
+      "termination": "win",
+      "comparisons": 3,
+      "flips": 0,
+      "example": null
+    },
+    {
+      "family": "RoundAdaptiveBot",
+      "seed": 841033,
+      "termination": "win",
+      "comparisons": 33,
+      "flips": 6,
+      "example": {
+        "turn": 19,
+        "pile": 3,
+        "pending": 3,
+        "reset": {
+          "action": "play",
+          "quantity": 1,
+          "score": -0.08799999999999986,
+          "bluff": 0.38000000000000006,
+          "can_hold": 1.0,
+          "challenge_score": -0.7199999999999996,
+          "play_risk": 0.27199999999999996,
+          "truthful": false,
+          "same_play": {
+            "quantity": 1,
+            "truthful": false,
+            "call_risk": 0.27199999999999996,
+            "score": -0.08799999999999986
+          }
+        },
+        "retained": {
+          "action": "call_bluff",
+          "quantity": null,
+          "score": -0.7517241379310344,
+          "bluff": 0.37471264367816093,
+          "can_hold": 1.0,
+          "challenge_score": -0.7517241379310344,
+          "play_risk": null,
+          "truthful": null,
+          "same_play": {
+            "quantity": 1,
+            "truthful": false,
+            "call_risk": 0.6897435897435897,
+            "score": -1.758974358974359
+          }
+        }
+      }
+    }
+  ]
+}

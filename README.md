@@ -9,6 +9,8 @@ on the link between opponent forecasts and decisions.
 
 [Play the hosted demo](https://bluff-study.vercel.app/) · [Would you call?](results/decision_lab.md) · [Can you force a win?](results/m10_puzzle.md) · [Project status](STATUS.md)
 
+**[Replay the same decision with memory on and off](results/memory_replay.md)** · See why Pranjol challenges even when the opponent looks more credible.
+
 [Forecast vs. decision results](results/forecast_and_decision.md) compare two
 frozen synthetic studies: the learner improved challenge forecasts, and the
 policy that used them had a lower post-switch win rate. The report links
