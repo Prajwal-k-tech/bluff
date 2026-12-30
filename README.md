@@ -22,6 +22,8 @@ its inputs and reproduction command.
 
 [Matched memory forks](results/m4_report.md) · Replay the same history against four opponent styles and inspect where adaptation hurts.
 
+[Shared memory experiment](results/m5_report.md) · See how a response in one context updates forecasts in another.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.
