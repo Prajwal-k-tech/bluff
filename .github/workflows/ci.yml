@@ -27,3 +27,4 @@ jobs:
       - run: python -m experiments.replay_forecast_and_decision --check
       - run: python -m experiments.decision_lab --check
       - run: python -m analysis.bluff_stream_probe | diff - results/m1_stream_probe.json
+      - run: python -m analysis.render_hazard_probe | diff - results/m2_hazard_probe.md

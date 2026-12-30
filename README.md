@@ -16,6 +16,8 @@ its inputs and reproduction command.
 
 **How fast should a bot forget?** [Try the change detector](analysis/bluff_stream_probe.py) · [Inspect the paired intervals](results/m1_stream_probe.json). The detector adapted faster after a sudden switch but lost accuracy on stable synthetic streams. It failed the advance criterion.
 
+[Follow-up experiment](results/m2_hazard_probe.md) · Averaging over possible change rates improved predictions over fixed decay across steady, abrupt and gradual synthetic schedules.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.
