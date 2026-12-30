@@ -18,6 +18,8 @@ its inputs and reproduction command.
 
 [Follow-up experiment](results/m2_hazard_probe.md) · Averaging over possible change rates improved predictions over fixed decay across steady, abrupt and gradual synthetic schedules.
 
+[Gameplay transfer test](results/m3_arena_probe.md) · Forecast gains after switches did not clear every control. The acting policy stayed fixed.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.

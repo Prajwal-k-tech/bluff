@@ -1,0 +1,708 @@
+{
+  "advance": false,
+  "prefix": {
+    "average": 0.21961407750101414,
+    "average_minus_decay": [
+      0.0002887552209330929,
+      -0.00044721271878529295,
+      0.0010426013848932488
+    ],
+    "average_minus_incumbent": [
+      0.004135262641853062,
+      -0.003633584485792672,
+      0.01347224464328675
+    ],
+    "decay": 0.21932532228008106,
+    "incumbent": 0.21547881485916107
+  },
+  "ruleset": "bluff-public-pile-v3",
+  "sequences": [
+    [
+      {
+        "responses": 10,
+        "sums": {
+          "average": 2.597487863240028,
+          "decay": 2.5935140436088884,
+          "incumbent": 2.0721429543727568
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 13,
+        "sums": {
+          "average": 2.741275503054175,
+          "decay": 2.809916756765636,
+          "incumbent": 2.8739348129132094
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 9,
+        "sums": {
+          "average": 1.6189066234102707,
+          "decay": 1.57019279201452,
+          "incumbent": 1.390127738097572
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 16,
+        "sums": {
+          "average": 3.5394314234139013,
+          "decay": 3.5372723168157822,
+          "incumbent": 3.8096621557398223
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 53,
+        "sums": {
+          "average": 10.579248877478353,
+          "decay": 10.72611883842543,
+          "incumbent": 11.156988995134121
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 56,
+        "sums": {
+          "average": 10.5931824340425,
+          "decay": 10.674570455296834,
+          "incumbent": 10.67688579632725
+        },
+        "termination": "truncated"
+      }
+    ],
+    [
+      {
+        "responses": 42,
+        "sums": {
+          "average": 7.934028671504138,
+          "decay": 7.926076417927822,
+          "incumbent": 8.585805466012495
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 14,
+        "sums": {
+          "average": 2.2392807975929085,
+          "decay": 2.2721801766533942,
+          "incumbent": 2.1888637011129792
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 36,
+        "sums": {
+          "average": 6.955321628061074,
+          "decay": 6.925773813183345,
+          "incumbent": 7.052842526831247
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 12,
+        "sums": {
+          "average": 2.3002914377321284,
+          "decay": 2.6503846392072865,
+          "incumbent": 2.7290496594128237
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 9,
+        "sums": {
+          "average": 1.9828274495522298,
+          "decay": 1.6133513526772003,
+          "incumbent": 1.687232755115889
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 10,
+        "sums": {
+          "average": 2.4616760764026235,
+          "decay": 2.4250478595931786,
+          "incumbent": 2.2903890741471193
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 7,
+        "sums": {
+          "average": 1.802003125,
+          "decay": 1.8018529158287848,
+          "incumbent": 1.700188888888889
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 6,
+        "sums": {
+          "average": 1.2389679477523625,
+          "decay": 1.2349349020590095,
+          "incumbent": 0.996059644368883
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 11,
+        "sums": {
+          "average": 2.752191717117369,
+          "decay": 2.745421103215397,
+          "incumbent": 3.1658125262464263
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 31,
+        "sums": {
+          "average": 8.232227436158254,
+          "decay": 8.401697121981567,
+          "incumbent": 8.278917647909815
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 48,
+        "sums": {
+          "average": 8.855028491705335,
+          "decay": 9.450763994482715,
+          "incumbent": 9.875820010531374
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 41,
+        "sums": {
+          "average": 6.976228672624729,
+          "decay": 8.314406268110377,
+          "incumbent": 9.055888096141834
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 29,
+        "sums": {
+          "average": 6.6581088443885745,
+          "decay": 6.703692375619201,
+          "incumbent": 7.368717850330458
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 38,
+        "sums": {
+          "average": 8.207715207553575,
+          "decay": 8.042951706307473,
+          "incumbent": 8.180407276862763
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 24,
+        "sums": {
+          "average": 2.838504264378683,
+          "decay": 2.7672677303261097,
+          "incumbent": 3.0841360497491856
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 7,
+        "sums": {
+          "average": 2.221560251112887,
+          "decay": 2.2159050541673784,
+          "incumbent": 2.0397375305947403
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 8,
+        "sums": {
+          "average": 1.411079345676217,
+          "decay": 1.3863422965056258,
+          "incumbent": 1.4165802587113714
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 8,
+        "sums": {
+          "average": 1.4590418828990748,
+          "decay": 1.4813280730279967,
+          "incumbent": 1.4806472137823397
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 11,
+        "sums": {
+          "average": 2.069686617439974,
+          "decay": 2.0707312506503746,
+          "incumbent": 1.382747581001293
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 9,
+        "sums": {
+          "average": 2.5974476090167107,
+          "decay": 2.5837805042647815,
+          "incumbent": 2.3998639347807478
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 15,
+        "sums": {
+          "average": 3.5533929628908236,
+          "decay": 3.635704734087997,
+          "incumbent": 3.963972795442387
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 45,
+        "sums": {
+          "average": 11.111320567587812,
+          "decay": 10.981993244906564,
+          "incumbent": 11.833449971500924
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 22,
+        "sums": {
+          "average": 4.4044984044468025,
+          "decay": 4.416166178920524,
+          "incumbent": 4.270485018255603
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 57,
+        "sums": {
+          "average": 7.955176938025208,
+          "decay": 8.10652941390109,
+          "incumbent": 9.047216785492733
+        },
+        "termination": "truncated"
+      }
+    ],
+    [
+      {
+        "responses": 58,
+        "sums": {
+          "average": 8.733414799757643,
+          "decay": 8.651033850558552,
+          "incumbent": 9.853986658247848
+        },
+        "termination": "truncated"
+      },
+      {
+        "responses": 37,
+        "sums": {
+          "average": 5.896261527038215,
+          "decay": 5.885852401037441,
+          "incumbent": 5.633901761584255
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 22,
+        "sums": {
+          "average": 3.9061816397465416,
+          "decay": 4.023296259886952,
+          "incumbent": 4.0097496832856825
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 11,
+        "sums": {
+          "average": 2.1829722135486653,
+          "decay": 2.729199235291582,
+          "incumbent": 2.6336485544146653
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 13,
+        "sums": {
+          "average": 0.514617853020601,
+          "decay": 1.4967063047053726,
+          "incumbent": 1.779173912493106
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 14,
+        "sums": {
+          "average": 1.5330242490606643,
+          "decay": 1.503197376798182,
+          "incumbent": 1.6308364037734526
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 5,
+        "sums": {
+          "average": 1.2772453522553382,
+          "decay": 1.2780530750665868,
+          "incumbent": 1.4187367346938775
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 10,
+        "sums": {
+          "average": 2.924655137746405,
+          "decay": 2.968581883657888,
+          "incumbent": 2.784636737288844
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 7,
+        "sums": {
+          "average": 1.8287414983735801,
+          "decay": 1.8125651010770893,
+          "incumbent": 1.6045090457175872
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 16,
+        "sums": {
+          "average": 3.647473914566448,
+          "decay": 3.787177108962561,
+          "incumbent": 4.002213763229443
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 24,
+        "sums": {
+          "average": 5.482447032272209,
+          "decay": 5.725232774963071,
+          "incumbent": 6.286567845559536
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 19,
+        "sums": {
+          "average": 2.9473523830806054,
+          "decay": 3.0132573454981704,
+          "incumbent": 3.4417282694148654
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 56,
+        "sums": {
+          "average": 10.821111212625068,
+          "decay": 10.730376236580952,
+          "incumbent": 11.725083603190066
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 14,
+        "sums": {
+          "average": 3.1888296413568207,
+          "decay": 3.166579396136113,
+          "incumbent": 3.2826056527630243
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 32,
+        "sums": {
+          "average": 7.7460690573921145,
+          "decay": 7.6750659163580295,
+          "incumbent": 7.650063026853581
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 9,
+        "sums": {
+          "average": 2.5893285372831767,
+          "decay": 2.451945368680564,
+          "incumbent": 2.4695371985572714
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 7,
+        "sums": {
+          "average": 1.3818731758452987,
+          "decay": 1.3642200271336373,
+          "incumbent": 1.2914146701608533
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 7,
+        "sums": {
+          "average": 1.887265598463706,
+          "decay": 1.8804136593439504,
+          "incumbent": 1.9208411298894537
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 6,
+        "sums": {
+          "average": 1.1823016032399003,
+          "decay": 1.1822869796726798,
+          "incumbent": 0.291696061728395
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 12,
+        "sums": {
+          "average": 3.0683245936176626,
+          "decay": 3.0660255790423756,
+          "incumbent": 3.170258302259431
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 9,
+        "sums": {
+          "average": 1.4750730584791576,
+          "decay": 1.4812395750447014,
+          "incumbent": 1.220036812826944
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 27,
+        "sums": {
+          "average": 7.3151375065544135,
+          "decay": 7.433581178880737,
+          "incumbent": 8.367670217139795
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 36,
+        "sums": {
+          "average": 5.039641399447312,
+          "decay": 5.077981399498114,
+          "incumbent": 5.451769604763592
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 56,
+        "sums": {
+          "average": 5.650232821754361,
+          "decay": 6.4903407676459315,
+          "incumbent": 7.045006601573004
+        },
+        "termination": "truncated"
+      }
+    ],
+    [
+      {
+        "responses": 31,
+        "sums": {
+          "average": 8.330268577394827,
+          "decay": 8.343648026768234,
+          "incumbent": 8.542431282106385
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 39,
+        "sums": {
+          "average": 7.398443370151113,
+          "decay": 7.388289542835396,
+          "incumbent": 7.633407869469462
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 14,
+        "sums": {
+          "average": 2.8571370246616286,
+          "decay": 2.9020875642456043,
+          "incumbent": 2.940386175771635
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 16,
+        "sums": {
+          "average": 2.5756554130107236,
+          "decay": 2.523319049357228,
+          "incumbent": 2.391292559733994
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 8,
+        "sums": {
+          "average": 1.340155845527829,
+          "decay": 1.3401528720545057,
+          "incumbent": 1.1696911797932144
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 17,
+        "sums": {
+          "average": 3.4264909300900586,
+          "decay": 3.588151192979375,
+          "incumbent": 3.2864981767598658
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 5,
+        "sums": {
+          "average": 1.1195531657399003,
+          "decay": 1.1192303867396145,
+          "incumbent": 0.9931222222222221
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 6,
+        "sums": {
+          "average": 1.8766827842904954,
+          "decay": 1.8647734686652062,
+          "incumbent": 1.7094009579082257
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 5,
+        "sums": {
+          "average": 1.4067854490005993,
+          "decay": 1.3991203620006882,
+          "incumbent": 1.4426298809469562
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 15,
+        "sums": {
+          "average": 3.1600859759732085,
+          "decay": 3.1931394079328466,
+          "incumbent": 3.7208632717921666
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 50,
+        "sums": {
+          "average": 9.88857710196601,
+          "decay": 9.992841422296534,
+          "incumbent": 10.334024331816957
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 16,
+        "sums": {
+          "average": 2.8148192676662553,
+          "decay": 2.671713635326064,
+          "incumbent": 2.961167959525308
+        },
+        "termination": "win"
+      }
+    ],
+    [
+      {
+        "responses": 54,
+        "sums": {
+          "average": 11.106474635678971,
+          "decay": 11.098078183041018,
+          "incumbent": 11.641748132950106
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 21,
+        "sums": {
+          "average": 4.967506029594758,
+          "decay": 4.824141176315444,
+          "incumbent": 4.795807829197574
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 23,
+        "sums": {
+          "average": 4.172976330520042,
+          "decay": 4.076732202473789,
+          "incumbent": 4.219687172637553
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 7,
+        "sums": {
+          "average": 1.547118330100219,
+          "decay": 1.5047380341635583,
+          "incumbent": 1.488795378015661
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 11,
+        "sums": {
+          "average": 3.4935263273727517,
+          "decay": 3.38295022177614,
+          "incumbent": 3.4603395489080735
+        },
+        "termination": "win"
+      },
+      {
+        "responses": 11,
+        "sums": {
+          "average": 2.246887735244061,
+          "decay": 2.2648894991243127,
+          "incumbent": 2.108573852550274
+        },
+        "termination": "win"
+      }
+    ]
+  ],
+  "switch": {
+    "average": 0.19789399733117893,
+    "average_minus_decay": [
+      -0.005313598257080714,
+      -0.01278099503593983,
+      0.0005221077569533666
+    ],
+    "average_minus_incumbent": [
+      -0.010465684105267133,
+      -0.020872548512971528,
+      -0.0008696176390788462
+    ],
+    "decay": 0.20320759558825965,
+    "incumbent": 0.20835968143644606
+  }
+}
