@@ -20,6 +20,8 @@ its inputs and reproduction command.
 
 [Gameplay transfer test](results/m3_arena_probe.md) · Forecast gains after switches did not clear every control. The acting policy stayed fixed.
 
+[Matched memory forks](results/m4_report.md) · Replay the same history against four opponent styles and inspect where adaptation hurts.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.

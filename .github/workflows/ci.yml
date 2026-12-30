@@ -29,3 +29,5 @@ jobs:
       - run: python -m analysis.bluff_stream_probe | diff - results/m1_stream_probe.json
       - run: python -m analysis.render_hazard_probe | diff - results/m2_hazard_probe.md
       - run: python -m analysis.replay_arena_probe | diff - results/m3_arena_probe.md
+      - run: python -m analysis.score_memory_forks | diff - results/m4_scores.json
+      - run: python -m analysis.render_memory_forks | diff - results/m4_report.md
