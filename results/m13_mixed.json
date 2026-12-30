@@ -1,0 +1,1090 @@
+{
+  "summary": {
+    "3": {
+      "min_age": 0,
+      "changed": 9,
+      "pairs": {
+        "LL": 18,
+        "??": 13,
+        "WW": 14,
+        "LW": 1,
+        "L?": 2
+      },
+      "brier": [
+        -0.04394606673466008,
+        -0.11306623476396711,
+        0.03242789771275365
+      ],
+      "lower": [
+        0.0,
+        -0.0625,
+        0.0625
+      ],
+      "upper": [
+        0.08333333333333333,
+        0.020833333333333332,
+        0.14583333333333334
+      ]
+    },
+    "20": {
+      "min_age": 11,
+      "changed": 9,
+      "pairs": {
+        "WW": 17,
+        "LL": 21,
+        "??": 9,
+        "WL": 1
+      },
+      "brier": [
+        -0.042148751320708604,
+        -0.1322892797401014,
+        0.04750232676590473
+      ],
+      "lower": [
+        -0.020833333333333332,
+        -0.0625,
+        0.0
+      ],
+      "upper": [
+        -0.020833333333333332,
+        -0.0625,
+        0.0
+      ]
+    },
+    "advance": false
+  },
+  "streams": [
+    {
+      "index": 0,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882030,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882031,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882032,
+          "base": "?",
+          "base_brier": 0.800749585611908,
+          "learned": "?",
+          "learned_brier": 0.19026315986955109,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882033,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 14,
+          "seed": 882030,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 14,
+          "seed": 882031,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 14,
+          "seed": 882032,
+          "base": "?",
+          "base_brier": 0.8406303844754809,
+          "learned": "?",
+          "learned_brier": 0.20927347281148007,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 14,
+          "seed": 882033,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882130,
+          "base": "L",
+          "base_brier": 0.7285125947294012,
+          "learned": "L",
+          "learned_brier": 0.09020179094460318,
+          "changed": true
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882131,
+          "base": "?",
+          "base_brier": 0.16825074481280317,
+          "learned": "?",
+          "learned_brier": 0.22459243170263904,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882132,
+          "base": "L",
+          "base_brier": 0.16825074481280317,
+          "learned": "L",
+          "learned_brier": 0.22459243170263904,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882133,
+          "base": "L",
+          "base_brier": 0.00030053242009668417,
+          "learned": "W",
+          "learned_brier": 0.6187442765032763,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882130,
+          "base": "L",
+          "base_brier": 0.6025168258612311,
+          "learned": "L",
+          "learned_brier": 0.14922022683107838,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882131,
+          "base": "?",
+          "base_brier": 0.02130997642249405,
+          "learned": "?",
+          "learned_brier": 0.3234375820319366,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882132,
+          "base": "L",
+          "base_brier": 0.02130997642249405,
+          "learned": "L",
+          "learned_brier": 0.3234375820319366,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882133,
+          "base": "L",
+          "base_brier": 0.0008285597819475339,
+          "learned": "L",
+          "learned_brier": 0.5117837312828715,
+          "changed": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882230,
+          "base": "W",
+          "base_brier": 0.9747144679790778,
+          "learned": "W",
+          "learned_brier": 0.04353962753265448,
+          "changed": true
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882231,
+          "base": "?",
+          "base_brier": 0.40010823475754964,
+          "learned": "?",
+          "learned_brier": 0.40638851648826074,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882232,
+          "base": "W",
+          "base_brier": 0.18023407161315377,
+          "learned": "W",
+          "learned_brier": 0.2179518160458652,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882233,
+          "base": "W",
+          "base_brier": 0.9227696268815234,
+          "learned": "W",
+          "learned_brier": 0.28490959688426337,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882230,
+          "base": "W",
+          "base_brier": 0.9410528304028756,
+          "learned": "W",
+          "learned_brier": 0.0029492864353353417,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882231,
+          "base": "W",
+          "base_brier": 0.03145343439671625,
+          "learned": "W",
+          "learned_brier": 0.07690379066502467,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882232,
+          "base": "W",
+          "base_brier": 0.007153640026600995,
+          "learned": "W",
+          "learned_brier": 0.02577847525424036,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882233,
+          "base": "W",
+          "base_brier": 0.829247707786022,
+          "learned": "W",
+          "learned_brier": 0.03983611302422967,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882330,
+          "base": "L",
+          "base_brier": 0.0009407501712388946,
+          "learned": "L",
+          "learned_brier": 0.6174199160790527,
+          "changed": true
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882331,
+          "base": "W",
+          "base_brier": 0.3437574885711994,
+          "learned": "W",
+          "learned_brier": 0.30021920522493406,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882332,
+          "base": "L",
+          "base_brier": 0.8254259990082745,
+          "learned": "?",
+          "learned_brier": 0.2938541928296285,
+          "changed": true
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882333,
+          "base": "W",
+          "base_brier": 0.27478548862473506,
+          "learned": "W",
+          "learned_brier": 0.35241797331534425,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 11,
+          "seed": 882330,
+          "base": "L",
+          "base_brier": 0.0005607174356448405,
+          "learned": "L",
+          "learned_brier": 0.47934658815017717,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 11,
+          "seed": 882331,
+          "base": "L",
+          "base_brier": 0.3152052392050972,
+          "learned": "L",
+          "learned_brier": 0.1878978579993047,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 11,
+          "seed": 882332,
+          "base": "?",
+          "base_brier": 0.8618477936400302,
+          "learned": "?",
+          "learned_brier": 0.4337601527079967,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 11,
+          "seed": 882333,
+          "base": "W",
+          "base_brier": 0.848752825015864,
+          "learned": "W",
+          "learned_brier": 0.22430410769616183,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882430,
+          "base": "?",
+          "base_brier": 0.8237198911874168,
+          "learned": "?",
+          "learned_brier": 0.2264457727226056,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882431,
+          "base": "L",
+          "base_brier": 0.10224261396498573,
+          "learned": "L",
+          "learned_brier": 0.16810532082241675,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882432,
+          "base": "L",
+          "base_brier": 0.008539579276319851,
+          "learned": "L",
+          "learned_brier": 0.27471939876293516,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882433,
+          "base": "?",
+          "base_brier": 0.008539579276319851,
+          "learned": "?",
+          "learned_brier": 0.27471939876293516,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 19,
+          "seed": 882430,
+          "base": "L",
+          "base_brier": 0.7546399427674746,
+          "learned": "L",
+          "learned_brier": 0.1271237109872638,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 19,
+          "seed": 882431,
+          "base": "L",
+          "base_brier": 0.003566701458864683,
+          "learned": "L",
+          "learned_brier": 0.08883488025197983,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 19,
+          "seed": 882432,
+          "base": "L",
+          "base_brier": 0.01723965179538592,
+          "learned": "L",
+          "learned_brier": 0.4140354668343713,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 19,
+          "seed": 882433,
+          "base": "L",
+          "base_brier": 0.01723965179538592,
+          "learned": "L",
+          "learned_brier": 0.4140354668343713,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882530,
+          "base": "L",
+          "base_brier": 0.10908147528682811,
+          "learned": "L",
+          "learned_brier": 0.2663733910821669,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882531,
+          "base": "W",
+          "base_brier": 0.009783357355100065,
+          "learned": "W",
+          "learned_brier": 0.17424738544946905,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882532,
+          "base": "?",
+          "base_brier": 0.009783357355100065,
+          "learned": "?",
+          "learned_brier": 0.17424738544946905,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 882533,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882530,
+          "base": "W",
+          "base_brier": 0.03247311331028656,
+          "learned": "W",
+          "learned_brier": 0.35272610999797305,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882531,
+          "base": "L",
+          "base_brier": 0.006110581906847666,
+          "learned": "L",
+          "learned_brier": 0.1175423046214436,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882532,
+          "base": "?",
+          "base_brier": 0.006110581906847666,
+          "learned": "?",
+          "learned_brier": 0.1175423046214436,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882533,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882630,
+          "base": "L",
+          "base_brier": 0.10504514209203887,
+          "learned": "L",
+          "learned_brier": 0.06650945925101637,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882631,
+          "base": "L",
+          "base_brier": 0.10504514209203887,
+          "learned": "L",
+          "learned_brier": 0.06650945925101637,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882632,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882633,
+          "base": "L",
+          "base_brier": 0.7526594228243286,
+          "learned": "L",
+          "learned_brier": 0.0321337805470075,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882630,
+          "base": "L",
+          "base_brier": 0.007220797667654157,
+          "learned": "L",
+          "learned_brier": 0.01576798376479431,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882631,
+          "base": "L",
+          "base_brier": 0.007220797667654157,
+          "learned": "L",
+          "learned_brier": 0.01576798376479431,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882632,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882633,
+          "base": "L",
+          "base_brier": 0.507525243114585,
+          "learned": "L",
+          "learned_brier": 0.006831509515874153,
+          "changed": true
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882730,
+          "base": "L",
+          "base_brier": 0.033051347635963735,
+          "learned": "L",
+          "learned_brier": 0.36619595631848273,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882731,
+          "base": "?",
+          "base_brier": 0.3050776214005511,
+          "learned": "?",
+          "learned_brier": 0.038634079338985244,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882732,
+          "base": "W",
+          "base_brier": 0.06646220175168938,
+          "learned": "W",
+          "learned_brier": 0.44915792014991696,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 882733,
+          "base": "L",
+          "base_brier": 0.5061474403961992,
+          "learned": "L",
+          "learned_brier": 0.12699741104445042,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 18,
+          "seed": 882730,
+          "base": "W",
+          "base_brier": 0.003641129101918703,
+          "learned": "W",
+          "learned_brier": 0.6977072772272527,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 18,
+          "seed": 882731,
+          "base": "?",
+          "base_brier": 0.6564506488358274,
+          "learned": "?",
+          "learned_brier": 0.0045880851306630745,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 18,
+          "seed": 882732,
+          "base": "W",
+          "base_brier": 0.008322812347647387,
+          "learned": "W",
+          "learned_brier": 0.7598956235965433,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 18,
+          "seed": 882733,
+          "base": "W",
+          "base_brier": 0.6321112576469329,
+          "learned": "W",
+          "learned_brier": 0.038814284988210025,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882830,
+          "base": "?",
+          "base_brier": 0.5898642745403629,
+          "learned": "?",
+          "learned_brier": 0.41623341701625444,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882831,
+          "base": "?",
+          "base_brier": 0.053811834627762886,
+          "learned": "?",
+          "learned_brier": 0.12591033031857865,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882832,
+          "base": "?",
+          "base_brier": 0.5898642745403629,
+          "learned": "?",
+          "learned_brier": 0.41623341701625444,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 0,
+          "seed": 882833,
+          "base": "L",
+          "base_brier": 0.5846859334373669,
+          "learned": "?",
+          "learned_brier": 0.09083584823126827,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882830,
+          "base": "?",
+          "base_brier": 0.03196135481437338,
+          "learned": "?",
+          "learned_brier": 0.4100363675879538,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882831,
+          "base": "?",
+          "base_brier": 0.6744065768327423,
+          "learned": "?",
+          "learned_brier": 0.12935472473059825,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882832,
+          "base": "L",
+          "base_brier": 0.03196135481437338,
+          "learned": "L",
+          "learned_brier": 0.4100363675879538,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 882833,
+          "base": "L",
+          "base_brier": 0.4905565499524182,
+          "learned": "L",
+          "learned_brier": 0.08819566516662009,
+          "changed": true
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882930,
+          "base": "?",
+          "base_brier": 0.278368803377514,
+          "learned": "?",
+          "learned_brier": 0.35602307681117357,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882931,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882932,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 1,
+          "seed": 882933,
+          "base": "?",
+          "base_brier": 0.00022820320436269678,
+          "learned": "?",
+          "learned_brier": 0.6905595580831054,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882930,
+          "base": "W",
+          "base_brier": 0.7580552423760544,
+          "learned": "W",
+          "learned_brier": 0.16268544896620601,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882931,
+          "base": "L",
+          "base_brier": 0.0,
+          "learned": "L",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882932,
+          "base": "W",
+          "base_brier": 0.0,
+          "learned": "W",
+          "learned_brier": 0.0,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 17,
+          "seed": 882933,
+          "base": "W",
+          "base_brier": 0.0008532189983561134,
+          "learned": "L",
+          "learned_brier": 0.47785814468670756,
+          "changed": true
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "rate": 0.25,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 883030,
+          "base": "W",
+          "base_brier": 0.49537405400976875,
+          "learned": "W",
+          "learned_brier": 0.26805579949637265,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 883031,
+          "base": "L",
+          "base_brier": 0.15592677940802818,
+          "learned": "L",
+          "learned_brier": 0.4246096297308122,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 883032,
+          "base": "L",
+          "base_brier": 0.047762267625171224,
+          "learned": "L",
+          "learned_brier": 0.2325336116156867,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 2,
+          "seed": 883033,
+          "base": "L",
+          "base_brier": 0.047762267625171224,
+          "learned": "L",
+          "learned_brier": 0.2325336116156867,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 16,
+          "seed": 883030,
+          "base": "?",
+          "base_brier": 0.6911187142865192,
+          "learned": "?",
+          "learned_brier": 0.20021042289302418,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 16,
+          "seed": 883031,
+          "base": "W",
+          "base_brier": 0.026706667047179625,
+          "learned": "W",
+          "learned_brier": 0.5194415174766608,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 16,
+          "seed": 883032,
+          "base": "W",
+          "base_brier": 0.005967868210071945,
+          "learned": "W",
+          "learned_brier": 0.31610155250164523,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 16,
+          "seed": 883033,
+          "base": "W",
+          "base_brier": 0.005967868210071945,
+          "learned": "W",
+          "learned_brier": 0.31610155250164523,
+          "changed": false
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "rate": 0.75,
+      "rows": [
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 883130,
+          "base": "?",
+          "base_brier": 0.008870672994840487,
+          "learned": "?",
+          "learned_brier": 0.1051717858094518,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 883131,
+          "base": "W",
+          "base_brier": 0.6891421515547133,
+          "learned": "W",
+          "learned_brier": 0.2067044968682539,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 883132,
+          "base": "W",
+          "base_brier": 0.5740463237045442,
+          "learned": "W",
+          "learned_brier": 0.14919981870035756,
+          "changed": false
+        },
+        {
+          "attempts": 3,
+          "age": 3,
+          "seed": 883133,
+          "base": "L",
+          "base_brier": 0.0010013727891115243,
+          "learned": "L",
+          "learned_brier": 0.45658105667520066,
+          "changed": true
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 883130,
+          "base": "?",
+          "base_brier": 0.005040636526971882,
+          "learned": "?",
+          "learned_brier": 0.10920373171707319,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 883131,
+          "base": "L",
+          "base_brier": 0.7722025470818581,
+          "learned": "L",
+          "learned_brier": 0.21300135512212073,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 883132,
+          "base": "W",
+          "base_brier": 0.6766254799797048,
+          "learned": "W",
+          "learned_brier": 0.1543476307852512,
+          "changed": false
+        },
+        {
+          "attempts": 20,
+          "age": 15,
+          "seed": 883133,
+          "base": "L",
+          "base_brier": 0.00055015494916263,
+          "learned": "L",
+          "learned_brier": 0.4648605520994439,
+          "changed": true
+        }
+      ]
+    }
+  ]
+}
