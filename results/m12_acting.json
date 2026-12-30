@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "changed": 3,
+    "counts": {
+      "LL": 6,
+      "WW": 8,
+      "WL": 1,
+      "LW": 1
+    },
+    "net_win_bounds": [
+      0,
+      0
+    ],
+    "advance": false
+  },
+  "rows": [
+    {
+      "family": "RoundHonestBot",
+      "seed": 866003,
+      "age": 3,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundMathBot",
+      "seed": 866103,
+      "age": 2,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundRandomBot",
+      "seed": 866203,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": true
+    },
+    {
+      "family": "RoundAdaptiveBot",
+      "seed": 866303,
+      "age": 3,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundHonestBot",
+      "seed": 866403,
+      "age": 3,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundMathBot",
+      "seed": 866503,
+      "age": 1,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundRandomBot",
+      "seed": 866603,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundAdaptiveBot",
+      "seed": 866703,
+      "age": 3,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundHonestBot",
+      "seed": 866803,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundMathBot",
+      "seed": 866903,
+      "age": 3,
+      "base": "L",
+      "learned": "L",
+      "changed": false
+    },
+    {
+      "family": "RoundRandomBot",
+      "seed": 867003,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundAdaptiveBot",
+      "seed": 867103,
+      "age": 3,
+      "base": "W",
+      "learned": "L",
+      "changed": true
+    },
+    {
+      "family": "RoundHonestBot",
+      "seed": 867203,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundMathBot",
+      "seed": 867303,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundRandomBot",
+      "seed": 867403,
+      "age": 3,
+      "base": "W",
+      "learned": "W",
+      "changed": false
+    },
+    {
+      "family": "RoundAdaptiveBot",
+      "seed": 867503,
+      "age": 3,
+      "base": "L",
+      "learned": "W",
+      "changed": true
+    }
+  ]
+}

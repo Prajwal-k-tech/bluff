@@ -26,6 +26,8 @@ its inputs and reproduction command.
 
 [Shared memory experiment](results/m5_report.md) · See how a response in one context updates forecasts in another.
 
+[Learning from a bluff you never challenge](results/opening_overlap.md) · A label-free opening model and its paired gameplay test.
+
 ## What is in this repository
 
 - **Game engine:** card, hand, turn, challenge, draw, and terminal-state logic in `cards.py` and `game.py`.
