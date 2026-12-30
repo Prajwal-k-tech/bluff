@@ -37,3 +37,4 @@ jobs:
       - run: python -m analysis.render_memory_replay | diff - results/memory_replay.md
       - run: python -m analysis.report_opening_overlap | diff - results/opening_overlap.md
       - run: python -m analysis.report_mixed_memory | diff - results/mixed_memory.md
+      - run: python -m analysis.check_headline

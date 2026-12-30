@@ -11,7 +11,7 @@ Results from different rulesets must be tracked separately.
 | --- | --- |
 | Local environment | Python 3.12 CPU on Linux. Exact resolved packages in [requirements-ci.txt](requirements-ci.txt). |
 | Tournament smoke | `python test_bots.py --games 20 --seed 20261005` completed. The missing checkpoint produces a runtime warning and a fallback in neural matchups. This is a simulator smoke test. |
-| Playable demo | [Hosted frontend](https://bluff-study.vercel.app/) and `/api/bots` returned HTTP 200 on 2026-12-29. `/api/health` returned 404. A complete hosted game and cold-start time still need verification. |
+| Playable demo | [Hosted frontend](https://bluff-study.vercel.app/) and `/api/bots` returned HTTP 200 on 2026-12-29. `/api/health` returned 404. On 2026-12-30 isolated Chromium with both recording and memory off reached a human turn after Pranjol opened. A complete hosted game and cold-start time still need verification. |
 | Historical effect-size claim | The 4.9–5.8 percentage-point figure has no verified public command, results artifact or checkpoint. Exclude it from resume and project claims pending reproduction. |
 | Training | The legacy continuous trainer test uses synthetic fixtures. Its live database ingestion is unfinished. No downloadable trained checkpoint is part of this checkout. |
 | Research metrics | Benchmark in progress. Headline results require a public artifact, ruleset, configuration, seed manifest and reproducible analysis. |

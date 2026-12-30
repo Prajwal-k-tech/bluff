@@ -2,31 +2,51 @@
 
 **Can an AI tell when you’re bluffing, and does knowing help it win?**
 
-Bluff is a two-player imperfect-information card game and a research project
-on the link between opponent forecasts and decisions.
+Play a two-player card game against Pranjol, then inspect how remembered behavior changes a decision under hidden information.
 
-[![Python CI](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml/badge.svg?branch=recruiter%2Fforecast-and-decision)](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml)
+[![Python CI](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Prajwal-k-tech/bluff/actions/workflows/ci.yml)
+[**Play Bluff**](https://bluff-study.vercel.app/) · [**Replay a decision with memory on and off**](results/memory_replay.md) · [**Solve a forced win**](results/m10_puzzle.md)
 
-[Play the hosted demo](https://bluff-study.vercel.app/) · [Would you call?](results/decision_lab.md) · [Can you force a win?](results/m10_puzzle.md) · [Project status](STATUS.md)
+## The surprising result
 
-**[Replay the same decision with memory on and off](results/memory_replay.md)** · See why Pranjol challenges even when the opponent looks more credible.
+In two separate synthetic studies, an opponent model predicted challenges more accurately, yet a policy using its forecasts won less often after opponents switched strategies.
 
-[Forecast vs. decision results](results/forecast_and_decision.md) compare two
-frozen synthetic studies: the learner improved challenge forecasts, and the
-policy that used them had a lower post-switch win rate. The report links
-its inputs and reproduction command.
+| Endpoint | Identities | Effect (95% CI) | Protocol verdict |
+| --- | ---: | ---: | --- |
+| Adjusted challenge Brier difference | 81 | -0.1048 [-0.1117, -0.0978] | PASS |
+| Post-switch win-rate difference | 81 | -4.63 pp [-7.72, -1.39] | FAIL |
 
-**How fast should a bot forget?** [Try the change detector](analysis/bluff_stream_probe.py) · [Inspect the paired intervals](results/m1_stream_probe.json). The detector adapted faster after a sudden switch but lost accuracy on stable synthetic streams. It failed the advance criterion.
+Lower Brier is better. Higher win rate is better. The studies used different panels. These results describe specific research policies and do not measure human performance or the live demo.
 
-[Follow-up experiment](results/m2_hazard_probe.md) · Averaging over possible change rates improved predictions over fixed decay across steady, abrupt and gradual synthetic schedules.
+[Inspect calibration and methodology](results/forecast_and_decision.md) · [Follow the experiments](results/README.md) · [Project status](STATUS.md)
 
-[Gameplay transfer test](results/m3_arena_probe.md) · Forecast gains after switches did not clear every control. The acting policy stayed fixed.
+Reproduce the table from published synthetic summaries with Python 3.12.
 
-[Matched memory forks](results/m4_report.md) · Replay the same history against four opponent styles and inspect where adaptation hurts.
+```bash
+python -m experiments.replay_forecast_and_decision --check
+```
 
-[Shared memory experiment](results/m5_report.md) · See how a response in one context updates forecasts in another.
+## A one-minute tour
 
-[Learning from a bluff you never challenge](results/opening_overlap.md) · A label-free opening model and its paired gameplay test. [Matched-memory follow-up](results/mixed_memory.md).
+1. [Choose whether to challenge](results/decision_lab.md) with the same bluff probability at different stakes.
+2. [See a decision flip](results/memory_replay.md) when Pranjol learns how often its own bluff might get called.
+3. [Compare equally experienced agents](results/mixed_memory.md) on matched deals against mixed strategies.
+
+## How the research works
+
+```mermaid
+flowchart LR
+    A[Legal player view] --> B[Card constraints]
+    A --> C[Opponent memory]
+    B --> D[Bluff and challenge forecasts]
+    C --> D
+    D --> E[Play, pass or challenge]
+    E --> F[Game engine]
+    F --> A
+    F --> G[Paired evaluation]
+```
+
+The public checkout includes the original game implementation and research replays. The hosted game and the newer research engine are versioned separately. The replays verify aggregate inference. They do not regenerate every underlying game.
 
 ## What is in this repository
 
@@ -68,7 +88,7 @@ Run a small bot tournament with:
 python test_bots.py --games 20 --seed 20261005
 ```
 
-The tournament runner is an experiment script; this command is not a benchmark or evidence of agent strength. See [`docs/`](docs/) for the rules, agent descriptions, training notes, and deployment setup.
+This command checks that the tournament runner works. Neural entries may fall back when a checkpoint is missing. See [`docs/`](docs/) for the rules, agent descriptions, training notes, and deployment setup.
 
 ## Repository map
 
